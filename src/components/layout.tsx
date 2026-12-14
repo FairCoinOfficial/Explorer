@@ -23,6 +23,7 @@ import { useLocation } from 'react-router-dom'
 import { useExplorerSidebar } from './app-sidebar'
 import { NodeHealthBanner } from './node-health-banner'
 import { PWAInstallPrompt } from './pwa-install-prompt'
+import { SiteFooter } from './site/footer'
 
 export function Layout({
   children,
@@ -94,6 +95,7 @@ export function Layout({
                   <NodeHealthBanner />
                   {children}
                 </main>
+                <SiteFooter />
               </ContentPanel>
             }
             detail={
@@ -113,6 +115,7 @@ export function Layout({
                     >
                       {detail}
                     </section>
+                    {wide ? null : <SiteFooter />}
                   </ContentPanel>
                 </DetailPaneContext.Provider>
               ) : undefined

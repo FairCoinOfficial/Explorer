@@ -13,6 +13,9 @@ Location:   vendor/oxy.so-bloom-7.7.1-explorer-pane-motion.2.tgz
 License:    Breathe License 1.0 (LicenseRef-Breathe-1.0)
 Copyright:  The Oxy Collective
 
+This copy of Bloom has been modified. The vendored package is a patched build;
+the changes are recorded in vendor/bloom-pane-motion.patch.
+
 Bloom is licensed under the Breathe License 1.0, which is a source-available
 license. It is not an open-source license and it is not the MIT License. Its
 terms, including those on commercial use, source availability and attribution,
