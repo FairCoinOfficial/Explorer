@@ -1,0 +1,37 @@
+THIRD-PARTY NOTICES
+
+The FairCoin Explorer's own source code is licensed under the MIT License
+(see LICENSE). That license does not extend to the third-party components
+listed below, which remain under their own terms.
+
+----------------------------------------------------------------------------
+Bloom by Oxy (vendored package)
+----------------------------------------------------------------------------
+
+Package:    @oxy.so/bloom 7.7.1-explorer-pane-motion.2
+Location:   vendor/oxy.so-bloom-7.7.1-explorer-pane-motion.2.tgz
+License:    Breathe License 1.0 (LicenseRef-Breathe-1.0)
+Copyright:  The Oxy Collective
+
+Bloom is licensed under the Breathe License 1.0, which is a source-available
+license. It is not an open-source license and it is not the MIT License. Its
+terms, including those on commercial use, source availability and attribution,
+are set out in the package's own LICENSE file.
+
+The package's LICENSE and NOTICE files are kept inside the vendored package
+(package/LICENSE and package/NOTICE in the tarball) and must not be removed.
+To read them without installing:
+
+    tar -xzOf vendor/oxy.so-bloom-7.7.1-explorer-pane-motion.2.tgz package/LICENSE
+    tar -xzOf vendor/oxy.so-bloom-7.7.1-explorer-pane-motion.2.tgz package/NOTICE
+
+Any further third-party components that Bloom itself bundles are listed in
+the package's NOTICE file and stay under their own licenses.
+
+----------------------------------------------------------------------------
+Other dependencies
+----------------------------------------------------------------------------
+
+Other npm dependencies are installed from the registry (see package.json and
+bun.lock). Each is distributed under its own license, which is included in
+its package.
