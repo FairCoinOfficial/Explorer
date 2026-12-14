@@ -1,0 +1,17 @@
+NOTICE
+
+Bloom by Oxy (@oxy.so/bloom), vendored in this directory as
+oxy.so-bloom-7.7.1-explorer-pane-motion.2.tgz.
+
+Copyright (c) 2026-present The Oxy Collective, Inc.
+
+Bloom is licensed under the Breathe License 1.0 (LicenseRef-Breathe-1.0).
+The Breathe License is a source-available license; it is not an open-source
+license and it is not the MIT License. The package's own LICENSE and NOTICE
+files are kept inside the tarball (package/LICENSE and package/NOTICE) and
+must not be removed.
+
+This copy of Bloom has been modified. The changes are recorded in
+bloom-pane-motion.patch in this directory.
+
+Interface built with Bloom by The Oxy Collective, licensed under the Breathe License 1.0. This copy of Bloom has been modified.
