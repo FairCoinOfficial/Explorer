@@ -223,3 +223,9 @@ Only key generation is done in-process (using the audited `@noble/curves` secp25
 - Realtime model: the server polls the FairCoin RPC (default every 4s) and pushes change events on `WS /api/ws`. Clients should treat HTTP `/api/*` as the source of truth and use the socket to invalidate/refetch.
 - Address balances/history require a FairCoin node with `addressindex=1`; without it the explorer degrades gracefully to validation-only data.
 - The MongoDB cache populates on demand; `bun run sync-db` (full historical sync) is optional.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full text.
+
+Third-party components, including the vendored Bloom package, are licensed under their own terms and are listed in [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES).
